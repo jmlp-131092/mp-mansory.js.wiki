@@ -1,0 +1,1 @@
+image::http://jmweb.esy.es/imgs/mpmansory.PNG[Example image]
