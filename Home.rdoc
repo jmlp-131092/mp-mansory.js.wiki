@@ -1,7 +1,7 @@
-# mp-mansory.js
-_A jQuery plugin to create mansory galleries using twitter bootstrap gridsystem_
+mp-mansory.js
+A jQuery plugin to create mansory galleries using twitter bootstrap gridsystem
 
-## How to use
+How to use
 
 1.create the HTML structure:
    <div id="my-gallery">
